@@ -1,4 +1,4 @@
 function greet(){
-    return "Hello!";
+    return "Hey this is a goodd!";
 }
 console.log(greet());
