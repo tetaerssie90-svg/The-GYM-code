@@ -1,0 +1,7 @@
+function person (name, age){
+    this.name = name;
+    this.age = age;
+}
+const user = new person("Alice", 22);
+console.log(user)
+console.log(user.name);
